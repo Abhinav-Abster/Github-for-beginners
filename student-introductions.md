@@ -17,11 +17,11 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 <!-- Add your introduction below this line -->
 
 ### [Your Name Here]
-- **GitHub Username:** @yourusername
-- **Location:** 
-- **Background:** 
-- **Learning Goals:** 
-- **Fun Fact:** 
-- **Date Added:** 
+- **GitHub Username:** @Abhinav-Abster
+- **Location:** Ranchi, Jharkhand, India
+- **Background:** Computer Science Student interested in everything about computer softwares :D
+- **Learning Goals:** I will do DSA, learn docker basics and learn typescript and java
+- **Fun Fact:** I can solve Rubik's cube in under 2 mins and I am better than you in Sekiro
+- **Date Added:** May 30, 2026
 
 
